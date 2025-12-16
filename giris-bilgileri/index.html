@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Şifre Kontrol</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        
+        input,
+        button {
+            display: block;
+            margin: 10px 0;
+            padding: 8px;
+            width: 200px;
+        }
+        
+        #sonuc {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <input type="text" id="kullanici" placeholder="Kullanıcı Adı">
+    <input type="password" id="sifre" placeholder="Şifre">
+    <button onclick="kontrolEt()">Kontrol Et</button>
+
+    <div id="sonuc"></div>
+
+    <script>
+        function kontrolEt() {
+            const dogruSifre = "1234";
+            const girilenSifre = document.getElementById("sifre").value;
+            const sonuc = document.getElementById("sonuc");
+
+            if (girilenSifre === dogruSifre) {
+                sonuc.textContent = "Aferin";
+                sonuc.style.color = "green";
+            } else {
+                sonuc.textContent = "Hatalı";
+                sonuc.style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
